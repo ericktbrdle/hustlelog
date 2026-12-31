@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e1116">
+  <meta name="color-scheme" content="dark">
+  <!-- Blocks the page from sending or loading anything from other websites -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'">
+  <title>Hustle Log</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">Daily log</h1>
+    <button type="button" id="backup-btn" class="small">Backup</button>
+  </header>
+
+  <main>
+    <button type="button" id="reminder" class="wide" hidden></button>
+    <section id="screen-daily" class="screen"></section>
+    <section id="screen-outreach" class="screen" hidden></section>
+    <section id="screen-decisions" class="screen" hidden></section>
+  </main>
+
+  <nav>
+    <button type="button" data-tab="daily" class="active">Daily</button>
+    <button type="button" data-tab="outreach">Outreach</button>
+    <button type="button" data-tab="decisions">Decisions</button>
+  </nav>
+
+  <dialog id="sheet"></dialog>
+  <div id="toast" role="status"></div>
+
+  <script src="storage.js"></script>
+  <script src="app.js"></script>
+  <script src="daily.js"></script>
+  <script src="outreach.js"></script>
+  <script src="decisions.js"></script>
+  <script src="start.js"></script>
+</body>
+</html>
